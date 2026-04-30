@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #27ae60;
+    padding: 15px 20px;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: white;
+}
+
+/* ===== PRINCIPAL ===== */
+.principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+}
+
+.texto{
+    flex: 2;
+}
+
+.texto button{
+    padding: 10px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+}
+
+.imagen{
+    flex: 1;
+}
+
+.imagen img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ===== PRODUCTOS ===== */
+.productos{
+    padding: 20px;
+    text-align: center;
+}
+
+.contenedor-productos{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 200px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px){
+    .principal{
+        flex-direction: column;
+    }
+}
